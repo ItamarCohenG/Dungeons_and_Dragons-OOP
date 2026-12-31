@@ -43,4 +43,4 @@ Examples:
 #### **2. Run the JAR File:**
 
 Execute the JAR with the necessary arguments, such as the directory containing your level files,
- using the following command: `java -jar hw3.jar "[NECESSARY ARGUMENTS]`
+ using the following command: `java -jar DnD.jar "[NECESSARY ARGUMENTS]`
